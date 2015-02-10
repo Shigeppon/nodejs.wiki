@@ -1,2 +1,2 @@
-[REPLについて](http://nodejs.jp/nodejs.org_ja/docs/v0.4/api/repl.html)
-[node-supervisor他](http://qiita.com/janus_wel/items/b628b457bd2b8c1a84fc)
+* [REPLについて](http://nodejs.jp/nodejs.org_ja/docs/v0.4/api/repl.html)
+* [node-supervisor他](http://qiita.com/janus_wel/items/b628b457bd2b8c1a84fc)
